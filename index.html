@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free WiFi - Watch Ad to Continue</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8f9fa; text-align: center; padding: 40px; }
+    .card { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 0 12px rgba(0,0,0,0.1); }
+    .timer { font-size: 18px; margin-top: 15px; }
+    footer { margin-top: 25px; font-size: 14px; color: #777; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>🎉 Enjoy Free WiFi Time!</h2>
+    <p>Watch this short ad to unlock your free internet access.</p>
+
+    <!-- Google AdSense placeholder -->
+    <!-- Replace this block with your real AdSense code when approved -->
+    <div style="margin: 20px 0; background: #ddd; padding: 40px; border-radius: 8px;">
+      <p><em>Ad space — replace with your AdSense ad code.</em></p>
+    </div>
+
+    <p class="timer">Redirecting to your WiFi portal in <span id="seconds">15</span> seconds...</p>
+  </div>
+
+  <footer>© 2025 Edward John Paulo — Free WiFi Portal</footer>
+
+  <script>
+    let time = 15;
+    const timer = document.getElementById("seconds");
+    const countdown = setInterval(() => {
+      time--;
+      timer.textContent = time;
+      if (time <= 0) {
+        clearInterval(countdown);
+        window.location.href = "http://10.0.0.1/"; // Redirect back to your LPB portal
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
